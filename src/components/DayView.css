@@ -1,0 +1,98 @@
+.day-view {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.day-view h2 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+  font-size: 2em;
+  text-align: center;
+}
+
+.day-view a:first-of-type {
+  display: inline-block;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, var(--secondary-color) 0%, #1e7e34 100%);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.day-view a:first-of-type:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(40, 167, 69, 0.3);
+}
+
+.events-list {
+  margin: 20px 0;
+}
+
+.event-item {
+  border: 2px solid #e9ecef;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.event-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color);
+}
+
+.event-item h3 {
+  margin: 0 0 10px 0;
+  color: var(--text-color);
+  font-size: 1.3em;
+}
+
+.event-item p {
+  margin: 8px 0;
+  color: var(--muted-text);
+  line-height: 1.5;
+}
+
+.event-item a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: var(--primary-color);
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.event-item a:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.day-view > a:last-child {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--muted-text);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.day-view > a:last-child:hover {
+  background: #495057;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(108, 117, 125, 0.3);
+}
